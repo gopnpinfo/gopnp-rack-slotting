@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.log
+_*.py
+*.xlsx
+!logo*.png
+.DS_Store
+.streamlit/secrets.toml
